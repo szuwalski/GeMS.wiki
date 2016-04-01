@@ -1,9 +1,9 @@
 ### GeMS user guide
 
 GeMS is a general management strategy evaluation framework designed to allow the quick comparison of management strategies under different population dynamics scenarios. A management strategy evaluation consists of 3 components:
-* Operating model: The operating model for GeMS is a two-box age- and length-structured population dynamics model with capacity for time-varying parameters is all population and management processes.  
+* Operating model: The operating model for GeMS is a two-box, age- and length-structured population dynamics model with capacity for time-varying parameters is all population and management processes.  
 * Estimation model:  Currently, two estimation models exist (with plans to add more): a surplus production model (coded in R) and an age- and length-structured model (coded in AD model Builder) with the capacity to allow growth, natural mortality, and selectivity to vary over time.  
-* Harvest control rule: Currently available are a fixed exploitation rate, a fixed catch, and a 40/10 control rule based on proxies of target biomasses and fishing mortalities.
+* Harvest control rule (HCR): Currently available HCRs are a fixed exploitation rate, a fixed catch, and a sloped control rule based on proxies of target biomasses and fishing mortalities.
 
 GeMS requires only a control file to begin a management strategy evaluation.  This wiki will walk the user through installing GeMS, setting up the control files, running the simulations, plotting the results, and comparing management strategies.
 
