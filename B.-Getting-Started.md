@@ -1,7 +1,7 @@
 ### Basic work flow
 Implementing a project using GeMS can be accomplished in a series of steps.
 
-1. Install GeMS
+1. Fork GeMS
 2. Create:
     * A directory within the GeMS folder for the project
     * Control files for desired scenarios based on the template
@@ -10,15 +10,4 @@ Implementing a project using GeMS can be accomplished in a series of steps.
 3. Use raw output to create custom figures for comparison
 
 ### Installing GeMS
-For now, installing GeMS from the development version on GitHub is the only way to access the code:
-
-    # install.packages("devtools") # installs 'devtools' 
-    devtools::install_github("szuwalski/General-MSE")
-
-(Insert reference to vignette and helpfiles eventually here)
-
-After installing GeMS, you have access to the main functions of GeMS:
-* GeMS(): Executes a management strategy evaluation for a given control file
-* GeMSplot(): Plots the output for a management strategy evaluation for a given control file
-* GeMScompare(): Produces plots and table that compare the results for different control files 
-
+Forking the code to your personal account and working within that repo is the ideal method for working with GeMS because it allows access to the most up-to-date code and for contributing to the software. We outline examples of how to implement GeMS later in the wiki.
