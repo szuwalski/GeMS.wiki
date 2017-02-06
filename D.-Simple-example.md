@@ -1,4 +1,4 @@
-GeMS can be implemented in the 9 lines of code below after specifying the control file.  We will now walk through what each line means, the output from the code and THIS.
+GeMS can be implemented in as little as 9 lines of code after specifying the control file.  We will now walk through a simple example, the output from the code, and plots produced.
 
 ```
     source("C:/GeMS/General_MSE_helpers.R") 
