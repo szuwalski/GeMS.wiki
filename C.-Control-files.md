@@ -46,3 +46,5 @@ Most of the age-structured assessment options determine what parameters are esti
 
 ###Production model assessment options
 ![](https://github.com/szuwalski/General-MSE/blob/master/Wiki/CTLfile7.png)
+
+The production model requires starting values for the optimizer and the estimation process can be sensitive to these values. An initial value for the carrying capacity (K) is specified as the unfished biomass (calculated internally in GeMS) times some constant (InitBzeroMod). An initial value for the intrinsic growth rate (r) is specified as some small value between 0 and 0.5 (InitGrowthRate). 
