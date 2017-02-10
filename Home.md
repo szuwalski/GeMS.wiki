@@ -1,6 +1,13 @@
 ### GeMS user guide
 
-GeMS is a general management strategy evaluation framework designed to allow the quick comparison of management strategies under different population dynamics scenarios. A management strategy evaluation consists of 3 components:
+GeMS is a general management strategy evaluation framework designed to allow the quick comparison of management strategies under different population dynamics scenarios. Example questions that can be answered with GeMS include:
+* What is the value of improved assessment methods or data for assessment?
+* How implementing an MPA or changing gear types or selectivity impact maximum sustainable yield?
+* How does the performance of a management strategy using a production model in terms of long term yield change under scenarios in which climate change influences somatic growth?
+* How does movement between two populations impact the performance of age-structured assessment methods?
+* How would changes in species interactions (via range shifts, for example) influence the potential yield of a given species?
+
+GeMS uses a management strategy evaluation framework to answer these questions, which consists of 3 components:
 * Operating model: The operating model for GeMS is a two-area, age- and length-structured population dynamics model with capacity for time-varying parameters in all population and management processes.  
 * Estimation model:  Currently, two estimation models exist (with plans to add more): a surplus production model (coded in R) and an age- and length-structured model (coded in AD model Builder) with the capacity to allow growth, natural mortality, and selectivity to vary over time.  
 * Harvest control rule (HCR): Currently available HCRs are a fixed exploitation rate, a fixed catch, and a sloped control rule based on proxies of target biomasses and fishing mortalities.
