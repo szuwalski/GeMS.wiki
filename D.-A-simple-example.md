@@ -1,4 +1,4 @@
-GeMS can be implemented in as little as 9 lines of code after specifying the control file.  We will now walk through a simple example, the output from the code, and plots produced.
+GeMS can be implemented in as little as 9 lines of code after specifying the control file.  We will now walk through a simple example, some of the output from the code, and plots produced.
 
 ```
     source("C:/GeMS/General_MSE_helpers.R") 
@@ -29,7 +29,7 @@ Secondly, a directory should be created in which the completed control file(s) i
     CreateFolderNameList<-c("Cod_Base_CTL","Cod_LowProd_CTL")
 
 ```
-Finally, a loop is set up to read in each control file and execute GeMS. Depending on the assessment method selected, a different output function may be used. In this example, the production model is used and "ProductionModelOutput()" is used to produce figures that will be placed in a folder named 'plots' in CurDir.
+Finally, a loop is used to read in each control file and execute GeMS. Depending on the assessment method selected, a different output function may be used to plot the results. In this example, the production model is used and "ProductionModelOutput()" is used to produce figures that will be placed in a folder named 'plots' in CurDir.
 
 ```
     for(x in 1:length(CreateFolderNameList))
