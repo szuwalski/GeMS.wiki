@@ -40,6 +40,10 @@ Finally, a loop is set up to read in each control file and execute GeMS. Dependi
     }
 ```
 
+In the process of running this code, folders will be created in 'CurDir' to house the results for each control file and a single folder will be created to hold selected plots.  Raw output for each scenario will be placed within the folders named for a given control file.  The format of this output changes depending upon the type of assessment method used. Production models have a single .csv that holds true and estimated values for quantities like biomass, reference points, and recommended catches.  Age-structured assessments would have many more files and folders
+![](https://github.com/szuwalski/General-MSE/blob/master/Wiki/MSE%20figure.png)
+
+
 What different sorts of output are there?
 
 
