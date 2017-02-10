@@ -1,8 +1,6 @@
-Production models are ubiquitous because they are easy to fit and require few data, but it's often unclear how they perform when assumptions are violated. THESE ARE THE BIG ASSUMPTIONS.
+Production models are ubiquitous because they are easy to fit and require few data, but it's often unclear how they perform when assumptions are violated. Mortality and reproduction are pooled, all individuals are considered identical in the population (e.g. there is no reproductive difference between a 1 kg and a 20 kg fish), and the parameters do not vary over time.  GeMS allows quantitative testing of production models under an array of circumstances that can be designed to undertand how badly violations of these assumptions influence management outcomes.
 
-GeMS allows quantitative testing of production models under an array of circumstances.
-
-For example, GeMS can easily answer the question, "How well can a population with cod-like characteristics be managed using a Schaefer model?" Set up control file. Select 'production model'. Be sure of THESE things. Write a short script.
+For example, GeMS can easily answer the question, "How well can a population with cod-like characteristics be managed using a Schaefer model?" More specifically, "What are the relative errors in references points and recommended catches resulting from calculating these quantities from the output of a surplus production model?"  The first step in answering this question is setting up the control file (see "Cod_Base_CTL") and be sure to select 'production model'. Be sure of THESE things. Write a short script.
 ![](https://github.com/szuwalski/General-MSE/blob/master/Cod_1_Production/plots/ProductionFits_Cod_Base_CTL.png)
 
 A production model can fit the data reasonably well, but the catch recommendations returned from applying the selected harvest control rule using FMSY and BMSY estimated from the Schaefer model do not reach those calculated using the true values.  This is due in large part to errors in the estimation of the reference points FMSY and BMSY from the production model.
