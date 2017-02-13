@@ -1,5 +1,5 @@
 
-The control file houses all of the specifications of the simulation controls, operating model, estimation model, and harvest control rule. A template called "Master_CTL.csv" is contained in the uppermost directory of this repository.  No entries may be deleted in this template or GeMS will not run. The control file has several important parts:
+The control file houses all of the user input for GeMS; a template control file called "Master_CTL.csv" is contained in the uppermost directory of this repository.  No entries may be deleted in this template or GeMS will not run. The control file has several important parts:
 * Simulation controls
 * Sampling parameters
 * Life history, fishery details, and historic fishing mortality for population 1
