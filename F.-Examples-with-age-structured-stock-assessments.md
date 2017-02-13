@@ -15,7 +15,7 @@ The model is able to fit the data sources (survey, CPUE, and catch) well when th
 
 In this case, both the fits to the catch and survey length proportions are good (as expected, given the matching dynamics of the assessment and operating model).  Cases in which the assessment model assumes dynamics other than the dynamics of the operating model present opportunities to assess the robustness of a given configuration of the assessment model. For example, applying an assessment model that assumes time-invariant natural mortality to data collected from an operating model in which natural mortality varies can uncover biases in estimated population processes and calculated reference points and management quantities.
 
-![](https://github.com/szuwalski/General-MSE/blob/master/Cod_5_AgeStructure/plots/LifeHistory_Cod_Age_Mvary_CTL.png)
+![](https://github.com/szuwalski/General-MSE/blob/master/Cod_5_AgeStructure/plots/LifeHistory_Cod_Age_Mvary_estM_CTL.png)
 
 This figure is standard output that shows that natural mortality shifts from 0.2 to 0.25 in year 35 of the simulated period. 
 
