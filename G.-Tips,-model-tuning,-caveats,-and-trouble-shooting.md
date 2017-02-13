@@ -13,9 +13,13 @@ This is usually because a parameter is incorrectly specified (e.g. t0n is 2, so 
 
 Error in plot comparisons when underlying operating model is different.
 
+Using GeMS for management strategy evaluation (full-feedback), projection modeling (no-feed back management strategy evaluation), or data simulation (e.g. for fitting spawner-recruit models).
+
+Why would one ever want to do full-feed back? The management systems and check or exacerbate biases in management controls and it is difficult to know what will happen without the feedback.
+
 Future additions:
- Different selectivity forms.
- Economics.
- User inputted harvest control rule.
- Tagging/Growth data.
+ * Different selectivity forms.
+ * Economics.
+ * User inputted harvest control rule.
+ * Tagging/Growth data.
  
