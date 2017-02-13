@@ -1,5 +1,5 @@
-to come
-(mishmash progress notes, look away!)
+## to come
+### (mishmash progress notes, look away!)
 
 Questions to ask:
 Does the model fit my data? (How do I answer this?)
