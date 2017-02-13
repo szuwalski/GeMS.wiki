@@ -7,11 +7,9 @@ We first demonstrate an example in which the assumptions of the assessment metho
 
 ![](https://github.com/szuwalski/General-MSE/blob/master/Cod_5_AgeStructure/plots/FitsToDataAgeStruc_Cod_AgeStructure_CTL.png)
 
-The model is able to fit the data sources (survey, CPUE, and catch) well when the underlying assumptions are correct. This results in accurate estimates of spawning biomass and enables the harvest control rule to return the spawning biomass to the target biomass.  Checking the fits of the data to the length proportion data for both the catch and survey (if available) is also important to ensure the assessment performed correctly.
+The model is able to fit the data sources (survey, CPUE, and catch) well when the underlying assumptions are correct. This results in accurate estimates of spawning biomass and enables the harvest control rule to return the spawning biomass to the target biomass.  Checking the fits of the data to the length proportion data for both the catch and survey (if available) is also important to ensure the assessment performed correctly. Fits to the catch proportion at length are shown below, dots are the observations and lines are the model fits.
 
 ![](https://github.com/szuwalski/General-MSE/blob/master/Cod_5_AgeStructure/plots/FitsToCatchLengths_Cod_AgeStructure_CTL.png)
-
-![](https://github.com/szuwalski/General-MSE/blob/master/Cod_5_AgeStructure/plots/FitsToSurvLengths_Cod_AgeStructure_CTL.png)
 
 In this case, both the fits to the catch and survey length proportions are good (as expected, given the matching dynamics of the assessment and operating model).  Cases in which the assessment model assumes dynamics other than the dynamics of the operating model present opportunities to assess the robustness of a given configuration of the assessment model. For example, applying an assessment model that assumes time-invariant natural mortality to data collected from an operating model in which natural mortality varies can uncover biases in estimated population processes and calculated reference points and management quantities.
 
