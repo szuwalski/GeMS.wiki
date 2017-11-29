@@ -1,46 +1,34 @@
-GeMS can be implemented in as little as 9 lines of code after specifying the control file.  We will now walk through a simple example, some of the output from the code, and plots produced.
+GeMS can be implemented in three lines of code after specifying the control file.  We will walk through a simple example, some of the output from the code, and plots produced by running this code: 
 
 ```
-    source("C:/GeMS/General_MSE_helpers.R") 
-    source("C:/GeMS/General_MSE_main.R") 
-    CurDir<-"C:/GeMS/Cod_1_Production/" 
-    setwd(CurDir) 
-    CreateFolderNameList<-c("Cod_Base_CTL","Cod_LowProd_CTL")
-
-    for(x in 1:length(CreateFolderNameList))
-    {
-     Inout  <-ReadCTLfile(paste(CurDir,CreateFolderNameList[x],".csv",sep=""))
-     GeMS(out=Inout,CreateFolderName=CreateFolderNameList[x])
-     ProductionModelOutput(CreateFolderNameList[x])
-    }
+source("run_GeMS.R")
+OMNames<-c("Cod_Base_CTL","Cod_LowProd_CTL")
+run_GeMS(CurDir=tempdir, CreateFolderNameList=OMNames,GeMSops = list(silent = T, ADoptions = "-gbs 2000000000"))
+ 
 ```
 
-The first necessary step is to source the two files that hold the functions used in GeMS. These should point to the directory in which you have forked GeMS.
+The first necessary step is to source the files that hold the functions used in GeMS. These should point to the directory in which you have forked GeMS. If you are working in Rstudio, the working directory already points to your project, so the path only needs to be 'run_GeMS.R'.
 
 ```
-    source("C:/GeMS/General_MSE_helpers.R") 
-    source("C:/GeMS/General_MSE_main.R") 
-```
-Secondly, a directory should be created in which the completed control file(s) is placed.  That directory should be specified as `CurDir` below and set as the working directory. The names of control files within that directory should then be designated as `CreateFolderNameList`.
+source("run_GeMS.R")
 
 ```
-    CurDir<-"C:/GeMS/Cod_1_Production/" 
-    setwd(CurDir) 
-    CreateFolderNameList<-c("Cod_Base_CTL","Cod_LowProd_CTL")
+Secondly, the location and names of the control files must be identified. The names entered in OMNames (i.e. the names of the control files in the project directory), will also be the names of the folders created to hold the output.
 
 ```
-Finally, a loop is used to read in each control file and execute GeMS. Depending on the assessment method selected, a different output function may be used to plot the results. In this example, the production model is used and `ProductionModelOutput()` is used to produce figures that will be placed in a folder named `plots/` in `CurDir`.
+tempdir <- file.path(getwd(), "Cod_1_Production")
+OMNames<-c("Cod_HighProd_CTL","Cod_Base_CTL","Cod_LowProd_CTL")
 
 ```
-    for(x in 1:length(CreateFolderNameList))
-    {
-     Inout  <-ReadCTLfile(paste(CurDir,CreateFolderNameList[x],".csv",sep=""))
-     GeMS(out=Inout,CreateFolderName=CreateFolderNameList[x])
-     ProductionModelOutput(CreateFolderNameList[x])
-    }
+
+Finally, 'run_GeMS' is called, which is a wrapper function containing all of the different functions used to perform the management strategy evaluation.  
+
+```
+run_GeMS(CurDir=tempdir, CreateFolderNameList=OMNames,GeMSops = list(silent = T, ADoptions = "-gbs 2000000000"))
+
 ```
 
-In the process of running this code, folders will be created in `CurDir` to house the results for each control file and a single folder will be created to hold selected plots.  Raw output for each scenario will be placed within the folders named for a given control file.  The format of this output changes depending upon the type of assessment method used. Production models have a single .csv that holds true and estimated values for quantities like biomass, reference points, and recommended catches.  Age-structured assessments would have many more files and folders because each year of each simulated population requires a folder into which the data, assessment code, and output are sent. 
+In the process of running this code, folders will be created in `tempdir` to house the results for each control file and a single folder will be created to hold selected plots.  Raw output for each scenario will be placed within the folders named for a given control file.  The format of this output changes depending upon the type of assessment method used. Production models have a single .csv that holds true and estimated values for quantities like biomass, reference points, and recommended catches.  Age-structured assessments would have many more files and folders because each year of each simulated population requires a folder into which the data, assessment code, and output are sent. 
 
 ![](https://github.com/szuwalski/General-MSE/blob/master/Wiki/SimpleExample.png)
 
