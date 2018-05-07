@@ -1,23 +1,18 @@
 GeMS can be implemented in a few lines of code after specifying the control file and the directories.  We will walk through a simple example, some of the output from the code, and plots produced by running this code: 
 
 ```
-GeMS.dir <- "C:/GeMS"
-Cur.dir <- getwd()
-source(file.path(GeMS.dir,"run_GeMS.R"))
-OMNames<-c("Cod_Base_CTL","Cod_LowProd_CTL")
-run_GeMS(GeMSDir=GeMS.dir, CurDir=Cur.dir, CreateFolderNameList=OMNames) 
-```
-
-The first necessary step is to source the files that hold the functions used in GeMS. These should point to the directory in which you have forked GeMS. If you are working in Rstudio, the working directory already points to your project, so the path only needs to be 'run_GeMS.R'.
+devtools::install_github("szuwalski/GeMS")
+library(GeMS)
+Cur.dir<-"C:/GeMS/Examples/Cod_1_Production/"
+OMNames<-c("Cod_LowProd_CTL","Cod_Base_CTL","Cod_HighProd_CTL")
+run_GeMS(MSEdir=Cur.dir,CTLNameList=OMNames)
 
 ```
-source(file.path(GeMS.dir,"run_GeMS.R"))
+
+First, the location and names of the control files must be identified. The names entered in OMNames (i.e. the names of the control files in the project directory), will also be the names of the folders created to hold the output.
 
 ```
-Secondly, the location and names of the control files must be identified. The names entered in OMNames (i.e. the names of the control files in the project directory), will also be the names of the folders created to hold the output.
-
-```
-tempdir <- file.path(GeMS.dir, "Cod_1_Production")
+Cur.dir<-"C:/GeMS/Examples/Cod_1_Production/"
 OMNames<-c("Cod_HighProd_CTL","Cod_Base_CTL","Cod_LowProd_CTL")
 
 ```
@@ -25,7 +20,7 @@ OMNames<-c("Cod_HighProd_CTL","Cod_Base_CTL","Cod_LowProd_CTL")
 Finally, 'run_GeMS' is called, which is a wrapper function containing all of the different functions used to perform the management strategy evaluation.  
 
 ```
-run_GeMS(GeMSDir=GeMS.dir, CurDir=Cur.dir, CreateFolderNameList=OMNames) 
+run_GeMS(MSEdir=Cur.dir,CTLNameList=OMNames)
 
 ```
 
