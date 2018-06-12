@@ -17,11 +17,11 @@ In this case, both the fits to the catch and survey length proportions are good 
 
 This figure is standard output that shows that natural mortality shifts from 0.2 to 0.25 in year 35 of the simulated period. 
 
-![](https://github.com/szuwalski/GeMS/blob/master/inst/extdata/Cod_5_AgeStructure/plots/ComparePopulationProcess.png)
+![](https://github.com/szuwalski/GeMS/blob/master/inst/extdata/Cod_5_AgeStructure/plots/ComparePopulationProcess_Cod_AgeStructure_CTLCod_Age_Mvary_CTLCod_Age_Mvary_estM_CTL.png)
 
 Assessment methods that assume a constant natural mortality (grey--black is median) provide difference estimates of key population processes when compared to assessment methods that estimate a time-varying natural mortality (pink-red is median). Positive biases appear in estimated recruitment and fishing mortality from the assessment with time-invariant natural mortality, but the assessment in which natural mortality varies is able to estimate these processes (and natural mortality) approximately without bias on average.  Biased estimates of population processes result in biased estimates of reference points used in management.
 
-![](https://github.com/szuwalski/General-MSE/blob/master/Examples/Cod_5_AgeStructure/plots/CompareRefPoints.png)
+![](https://github.com/szuwalski/General-MSE/blob/master/inst/extdata/Cod_5_AgeStructure/plots/CompareRefPointsCod_AgeStructure_CTLCod_Age_Mvary_CTLCod_Age_Mvary_estM_CTL.png)
 
 Estimated spawning biomass, the target biomass and fishing mortality from the assessment in which natural mortality is time-invariant are all positively biased, which ultimately results in a positively biased total allowable catch (denoted 'OFL' here). However, estimates and calculated reference points from the assessment with time-varying natural mortality displayed a smaller bias on average.  Spawning biomass and the total allowable catch can also be compared over time.
 
