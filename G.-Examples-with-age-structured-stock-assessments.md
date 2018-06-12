@@ -23,9 +23,12 @@ Assessment methods that assume a constant natural mortality (grey--black is medi
 
 ![](https://github.com/szuwalski/General-MSE/blob/master/inst/extdata/Cod_5_AgeStructure/plots/CompareRefPointsCod_AgeStructure_CTLCod_Age_Mvary_CTLCod_Age_Mvary_estM_CTL.png)
 
-Estimated spawning biomass, the target biomass and fishing mortality from the assessment in which natural mortality is time-invariant are all positively biased, which ultimately results in a positively biased total allowable catch (denoted 'OFL' here). However, estimates and calculated reference points from the assessment with time-varying natural mortality displayed a smaller bias on average.  Spawning biomass and the total allowable catch can also be compared over time.
+Estimated spawning biomass, the target biomass and fishing mortality from the assessment in which natural mortality is time-invariant are all positively biased, which ultimately results in a positively biased total allowable catch (denoted 'OFL' here). However, estimates and calculated reference points from the assessment with time-varying natural mortality displayed a smaller bias on average.  Spawning biomass and the total catch can also be compared over time.
 
-![](https://github.com/szuwalski/GeMS/blob/master/inst/extdata/Cod_5_AgeStructure/plots/AgeStructuredFits_Cod_AgeStructure_CTL.png)
+![](https://github.com/szuwalski/GeMS/blob/master/inst/extdata/Cod_5_AgeStructure/plots/Spbio_true_vs_estCod_AgeStructure_CTLCod_Age_Mvary_CTLCod_Age_Mvary_estM_CTL.png)
+
+![](https://github.com/szuwalski/GeMS/blob/master/inst/extdata/Cod_5_AgeStructure/plots/Catch_true_vs_estCod_AgeStructure_CTLCod_Age_Mvary_CTLCod_Age_Mvary_estM_CTL.png)
+
 
 Given the scale of the data, fits to spawning biomass are a little difficult to see. However, the first column (in which the assessment assumptions match the operating model), the fits are very close and would pass the 'runs test'. The second column (in which the assessment assumes time-invariant natural mortality, but natural mortality varies over time in the operating model), the fits are not as good and there are periods of time that would fail the runs test.  Fits in the final column (in which the assessment estimated time-varying natural mortality, and natural mortality varies over time in the operating model) are improved, but noisier as a result of estimating time-varying natural mortality.  Estimated total allowable catches mirror the truth in the first column, are biased in the second column, and less biased, but more variable in the third column.
 
