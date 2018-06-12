@@ -14,7 +14,7 @@ Given the poor fits of the Schaefer model to the data, it is natural to ask, "Un
 
 Visually the model fits look very similar, but the estimated total allowable catches are much closer to the 'true' values for the simulated stock with lower productivity (a lower steepness). This stems from a better ability to estimate reference points. 
 
-![](https://github.com/szuwalski/GeMS/blob/master/inst/extdata/Cod_1_Production/plots/ProductionRefPoints_Cod_LowProd_CTL_Cod_Base_CTL_Cod_HighProd_CTL.png)
+![](https://github.com/szuwalski/GeMS/blob/master/inst/extdata/Cod_1_Production/plots/ProductionRefPoints_Cod_LowProd_CTLCod_Base_CTLCod_HighProd_CTL.png)
 
 This toy example illustrates the how, by changing one parameter at a time in the dynamics, the impact on management performance can be assessed. Several other examples are available in the repository that outline ways to explore the effects of:
  * Changes in selectivity on management performance (Cod_2_Selectivity), 
