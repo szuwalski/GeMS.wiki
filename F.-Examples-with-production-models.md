@@ -4,11 +4,11 @@ For example, GeMS can easily answer the question, "How well can a population wit
 
 ![](https://github.com/szuwalski/GeMS/blob/master/inst/extdata/Cod_1_Production/plots/ProductionFits_Cod_Base_CTL.png)
 
-A production model can fit the simulated data reasonably well, but catch recommendations returned from applying the selected harvest control rule (i.e. using FMSY and BMSY estimated from the Schaefer model) do not reach those calculated using the true values.  This is due in large part to errors in the estimation of the reference points FMSY and BMSY from the production model.
+A production model can fit the simulated data reasonably well, but catch recommendations returned from applying the selected harvest control rule (i.e. using FMSY and BMSY estimated from the Schaefer model) do not match those calculated using the true values.  This is due in large part to errors in the estimation of the reference points FMSY and BMSY from the production model.
 
 ![](https://github.com/szuwalski/GeMS/blob/master/inst/extdata/Cod_1_Production/plots/ProductionRefPoints_Cod_Base_CTL.png)
 
-Given the poor fits of the Schaefer model to the data, it is natural to ask, "Under what circumstances can a Schaefer model be used to manage a stock without sacrificing yield?" There are many variables that may be adjusted to ask this question, but one of the most important is steepness--a key determinant of stock productivity.  By replicating the analysis above with steepness decreased to 0.45, we can produce identical plots to those above and compare the performance.
+Given the poor fits of the Schaefer model to the data, it is natural to ask, "Under what circumstances can a Schaefer model be used to manage a stock without sacrificing yield?" There are many variables that may be adjusted to ask this question, but one of the most important is steepness--a key determinant of stock productivity.  By replicating the analysis above with steepness decreased to 0.45 (Low_Prod) and increased to 0.8 (High_Prod), we can produce identical plots to those above and compare the performance.
 
 ![](https://github.com/szuwalski/GeMS/blob/master/inst/extdata/Cod_1_Production/plots/ProductionFits_Cod_LowProd_CTLCod_Base_CTLCod_HighProd_CTL.png)
 
