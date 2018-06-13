@@ -1,4 +1,4 @@
-GeMS can be implemented in a few lines of code after specifying the control file and the directories.  We will walk through a simple example, some of the output from the code, and plots produced by running the code seen in ```B. Introduction```: 
+GeMS can be implemented in a few lines of code after specifying the control file and the directories.  We will walk through a simple example, some of the output from the code, and plots produced by running the code seen in ```C. Getting Started```: 
 
 ```
 devtools::install_github("szuwalski/GeMS")
