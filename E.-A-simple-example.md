@@ -1,25 +1,10 @@
-GeMS can be implemented in a few lines of code after specifying the control file and the directories.  We will walk through a simple example, some of the output from the code, and plots produced by running this code: 
+GeMS can be implemented in a few lines of code after specifying the control file and the directories.  We will walk through a simple example, some of the output from the code, and plots produced by running the code seen in ```B. Introduction```: 
 
 ```
 devtools::install_github("szuwalski/GeMS")
 library(GeMS)
 Cur.dir<-"C:/GeMS/Examples/Cod_1_Production/"
 OMNames<-c("Cod_LowProd_CTL","Cod_Base_CTL","Cod_HighProd_CTL")
-run_GeMS(MSEdir=Cur.dir,CTLNameList=OMNames)
-
-```
-
-First, the location and names of the control files must be identified. The default location is set to the current working directory. The names entered in OMNames (i.e. the names of the control files in the project directory), will also be the names of the folders created to hold the output.
-
-```
-Cur.dir<-"C:/GeMS/Examples/Cod_1_Production/"
-OMNames<-c("Cod_HighProd_CTL","Cod_Base_CTL","Cod_LowProd_CTL")
-
-```
-
-Finally, 'run_GeMS' is called, which is a wrapper function containing all of the different functions used to perform the management strategy evaluation.  
-
-```
 run_GeMS(MSEdir=Cur.dir,CTLNameList=OMNames)
 
 ```
