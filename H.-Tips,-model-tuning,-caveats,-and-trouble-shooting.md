@@ -1,15 +1,16 @@
-## to come
-### (mishmash progress notes, look away!)
+## Under construction
 
 Questions to ask:
-Does the model fit my data? (How do I answer this?)
-Did the model converge? (Check the gradients.)
-Why doesn't my production model fit the data? (Check the starting values/modifiers for K and r.)
+Does the model fit my data? (Check the plots)
+ 
+Did the model converge? (Check the gradients.) 
+
+Why doesn't my production model fit the data? (Check the starting values/modifiers for K and r.) 
+
 Do I have any parameters that are time-varying and therefore a vector? (Make sure the vector length equals SimYear.)
 
 Error messages often pop up in the harvest control rule if the model is improperly specified.
-(SpBio<BMSY) NAs are not something or other.
-This is usually because a parameter is incorrectly specified (e.g. t0n is 2, so there are age classes with length <0 or a parameter specified as a vector is too short).
+(SpBio<BMSY) NAs are not something or other. This is usually because a parameter is incorrectly specified (e.g. t0n is 2, so there are age classes with length <0 or a parameter specified as a vector is too short).
 
 Time for simulation can be long when executing age-structured assessments. (Example times)
 
@@ -24,4 +25,4 @@ Future additions:
  * Economics.
  * User inputted harvest control rule.
  * Tagging/Growth data.
- 
+ * Others noted in issue tracker.
